@@ -5,6 +5,7 @@ Página de `quedamos.com.mx`. Es un solo HTML estático: no hay que compilar nad
 | Ruta | Qué es |
 |---|---|
 | `quedamos-landing/` | El sitio (`index.html`, `assets/`, `.nojekyll`). Es lo único que se publica. |
+| `quedamos-landing/aviso-privacidad.html` | Aviso de privacidad; GitHub Pages lo sirve en `/aviso-privacidad`. |
 | `.github/workflows/publicar.yml` | En cada push a `main` que toque `quedamos-landing/`, copia la carpeta a la raíz de la rama `gh-pages`. |
 
 ## Publicar
